@@ -1,0 +1,41 @@
+"""Shared frozen MixFormerV2-B backbone adapter and feature extraction utilities."""
+
+from .mv2_adapter import (
+    SCALAR_FEATURE_NAMES,
+    RoiGridSampler,
+    build_and_load_mv2_network,
+    build_causal_scalar_features,
+    clip_box_margin,
+    count_backbone_params,
+    edge_1d_stats_torch,
+    extract_conditioned_vit_features,
+    extract_template_only_features,
+    forward_mv2_cached_with_features,
+    forward_mv2_with_features,
+    interpolate_pos_embed_2d,
+    load_mv2_checkpoint_raw,
+    load_mv2_config,
+    map_box_back_around,
+    module_state_sha256,
+    sha256_file,
+)
+
+__all__ = [
+    "SCALAR_FEATURE_NAMES",
+    "RoiGridSampler",
+    "build_and_load_mv2_network",
+    "build_causal_scalar_features",
+    "clip_box_margin",
+    "count_backbone_params",
+    "edge_1d_stats_torch",
+    "extract_conditioned_vit_features",
+    "extract_template_only_features",
+    "forward_mv2_cached_with_features",
+    "forward_mv2_with_features",
+    "interpolate_pos_embed_2d",
+    "load_mv2_checkpoint_raw",
+    "load_mv2_config",
+    "map_box_back_around",
+    "module_state_sha256",
+    "sha256_file",
+]

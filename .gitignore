@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments & IDEs
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Datasets, Checkpoints, and Outputs (never committed)
+/data/
+/datasets/
+/checkpoints/
+/weights/
+/outputs/
+/eval/
+/logs/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.json.gz
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# Third-party clone (installed separately per README)
+third_party/MixFormerV2/
